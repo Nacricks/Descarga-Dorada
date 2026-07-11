@@ -1,0 +1,97 @@
+TÉRMINOS Y CONDICIONES DE USO — DESCARGA DORADA
+Última actualización: 2026-07-10
+
+Antes de instalar, leé estos términos. Al continuar con la instalación,
+aceptás lo siguiente:
+
+1. QUÉ ES ESTA APLICACIÓN
+   Descarga Dorada es una herramienta de escritorio que te permite guardar
+   audio y video en tu propia computadora, y crear/compartir playlists
+   entre usuarios mediante archivos locales. No incluye ningún servidor,
+   cuenta de usuario ni recolección de datos personales.
+
+2. USO RESPONSABLE Y DERECHOS DE AUTOR
+   Esta app está pensada para contenido de tu propiedad, de dominio público
+   o con licencia libre. Descargar contenido con derechos de autor sin
+   autorización del titular puede infringir la ley de tu país y los
+   términos de servicio de la plataforma de origen. Vos sos la única
+   persona responsable del contenido que decidas descargar. Los
+   desarrolladores de esta app no se responsabilizan por el uso que le des.
+
+3. SIN GARANTÍAS
+   El software se entrega "tal cual", sin garantías de ningún tipo,
+   expresas o implícitas, incluyendo pero no limitado a que funcione sin
+   errores, que esté disponible en todo momento, o que sea compatible con
+   todos los sitios de video/audio existentes.
+
+4. LIMITACIÓN DE RESPONSABILIDAD
+   En ningún caso los autores de Descarga Dorada serán responsables por
+   daños directos, indirectos, incidentales o consecuentes derivados del
+   uso o la imposibilidad de uso de esta aplicación.
+
+5. DEPENDENCIAS DE TERCEROS
+   La app puede utilizar herramientas de terceros de código abierto (como
+   yt-dlp y FFmpeg) para funcionar. Estas herramientas tienen sus propias
+   licencias, que podés consultar en sus repositorios oficiales.
+
+6. PLAYLISTS COMUNITARIAS
+   Los archivos de playlist que crees o importes son simples archivos de
+   texto (.json) que vos compartís por tu cuenta (mensajería, almacenamiento
+   en la nube, etc.). No hay un servidor central que aloje ni modere ese
+   contenido, por lo que sos responsable de lo que compartís e importás.
+
+7. CAMBIOS A ESTOS TÉRMINOS
+   Estos términos pueden actualizarse en futuras versiones de la app. La
+   versión vigente siempre se mostrará en este instalador.
+
+Si no estás de acuerdo con estos términos, cancelá la instalación.
+
+--------------------------------------------------------------------------
+
+TERMS AND CONDITIONS OF USE — DESCARGA DORADA (GOLDEN DOWNLOAD)
+Last updated: 2026-07-10
+
+Please read before installing. By proceeding with installation, you agree
+to the following:
+
+1. WHAT THIS APPLICATION IS
+   Descarga Dorada is a desktop tool that lets you save audio and video
+   files to your own computer, and create/share playlists between users
+   through local files. It does not include any server, user account, or
+   personal data collection.
+
+2. RESPONSIBLE USE AND COPYRIGHT
+   This app is intended for content you own, public-domain content, or
+   freely licensed content. Downloading copyrighted content without the
+   rights holder's authorization may violate the law in your country and
+   the source platform's terms of service. You are solely responsible for
+   the content you choose to download. The developers of this app accept
+   no responsibility for how you use it.
+
+3. NO WARRANTIES
+   The software is provided "as is", without warranties of any kind,
+   express or implied, including but not limited to error-free operation,
+   constant availability, or compatibility with every existing video/audio
+   site.
+
+4. LIMITATION OF LIABILITY
+   Under no circumstances shall the authors of Descarga Dorada be liable
+   for any direct, indirect, incidental, or consequential damages arising
+   from the use or inability to use this application.
+
+5. THIRD-PARTY DEPENDENCIES
+   The app may rely on open-source third-party tools (such as yt-dlp and
+   FFmpeg) to function. These tools have their own licenses, available in
+   their official repositories.
+
+6. COMMUNITY PLAYLISTS
+   Playlist files you create or import are plain text (.json) files that
+   you share on your own (messaging apps, cloud storage, etc.). There is
+   no central server hosting or moderating that content, so you are
+   responsible for what you share and import.
+
+7. CHANGES TO THESE TERMS
+   These terms may be updated in future versions of the app. The current
+   version will always be shown in this installer.
+
+If you do not agree with these terms, cancel the installation.
