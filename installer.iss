@@ -2,7 +2,7 @@
 ; Compilar con: ISCC.exe installer.iss
 
 #define MyAppName "Descarga Dorada"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppExeName "DescargaDorada.exe"
 
 [Setup]
